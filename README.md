@@ -3,7 +3,7 @@
 X Layer ERC-20 permission explanations, an inert clone challenge with actual SHA-256 comparisons, a release manifest checker, and an adapter to read files through the official TapeKit kernel.
 
 ## Run
-Node 24 or newer. No package installation needed. Run `npm run build`, `npm test`, then `npm start`. Open http://127.0.0.1:4318 .
+Node 24 or newer. No package installation needed. Run `node scripts/release.mjs`, `node --test tests/*.test.mjs`, then `node scripts/serve.mjs`. Open http://127.0.0.1:4318 . The equivalent npm scripts are also available; on Windows PowerShell use npm.cmd if npm.ps1 is disabled.
 
 ## What is implemented
 - Read one wallet/token/spender ERC-20 allowance at a specified recent block; check data agreement across RPC operators.

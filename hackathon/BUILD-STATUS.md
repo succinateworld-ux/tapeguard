@@ -9,7 +9,7 @@ Executed checks: 18 project tests passed after the real-app clone implementation
 Observed in native Chrome:
 - Desktop and narrow-window layouts rendered and were inspected.
 - Initial fixture challenge accepted original bytes and blocked altered bytes; browser receipt saved under artifacts/evidence/initial-fixture-browser-receipt.json.
-- Initial 25-file build verification passed. The later build includes the real-app-source challenge; its browser recheck is tracked separately in final evidence.
+- Final real-app-source challenge passed in Chrome: original app.js (10,524 bytes) accepted; altered copy (10,592 bytes) blocked. Expected hash e1da2b0c82355579db651b4b0056220c6eab4242e2ec4a3ac88a8bc9cd9f00f9; changed hash db839af6d998034ffe9b0084a360c2cfdb26a92046abacc7f96b3fd0a0dc3edf. Neither source candidate was executed. Final 26-file manifest verification passed.
 - Official TapeKit read of 1.2.344.tape/index.html succeeded with SHA-256 758d3e839a784cdb4db6a74d9407b82ffe77c030965f582ff5fd4adf7f6d516f. This is a third-party container and does not establish TapeGuard publication or publisher identity.
 - Live allowance attempt for public placeholder wallet/spender and the documented USDT0 token rejected stale/future block data. No accepted live allowance verdict is claimed.
 
