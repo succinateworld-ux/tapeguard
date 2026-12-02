@@ -1,0 +1,6 @@
+{
+  "kind": "local-build-reference",
+  "onchain": false,
+  "path": "app.js",
+  "sha256": "e1da2b0c82355579db651b4b0056220c6eab4242e2ec4a3ac88a8bc9cd9f00f9"
+}

@@ -1,0 +1,9 @@
+.deps/
+tapeguard/
+node_modules/
+.env
+*.tgz
+*.zip
+data/
+artifacts/
+.openai/*credential*

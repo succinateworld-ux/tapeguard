@@ -1,0 +1,27 @@
+# TapeGuard
+
+X Layer ERC-20 permission explanations, an inert clone challenge with actual SHA-256 comparisons, a release manifest checker, and an adapter to read files through the official TapeKit kernel.
+
+## Run
+Node 24 or newer. No package installation needed. Run `npm run build`, `npm test`, then `npm start`. Open http://127.0.0.1:4318 .
+
+## What is implemented
+- Read one wallet/token/spender ERC-20 allowance at a specified recent block; check data agreement across RPC operators.
+- Explain zero, finite and unlimited allowance in ordinary language. Token symbols are untrusted display labels; contract addresses remain visible.
+- Prepare and download an exact `approve(spender, 0)` transaction request. This preview does not connect wallets, sign, send, or move funds.
+- Run the actual app.js and an altered copy through hash verification and download receipts. The altered source swaps an approve-zero request for an unlimited approval. Neither candidate is executed or connected to a wallet by the challenge.
+- Check build files against the local release manifest.
+- Read an existing X Layer TapeOut file with vendored official TapeKit. A Chrome read of 1.2.344.tape/index.html succeeded on December 2, 2026, yielding SHA-256 758d3e839a784cdb4db6a74d9407b82ffe77c030965f582ff5fd4adf7f6d516f. This is a third-party site, not TapeGuard's published release.
+
+## Trust boundary and honest demo
+The shipped challenge reference and release manifest are local build pins, not published TapeOut anchors. This demonstrates integrity checking mechanics only. Do not describe it as TapeOut stopping a live theft. A compromised server can change both a verifier and its reference; use independently trusted release/publisher information and an independently trusted verifier. Even a correctly retrieved onchain file can contain malicious code. The current preview does not render any candidate HTML.
+
+Before submitting: publish an authorized TapeGuard release through TapeOut, establish a separately trusted release pin and publisher identity, verify real X Layer retrieval, record genuine network evidence, and capture the demo. Publishing prerequisites and costs are unresolved. No mainnet transaction has been authorized or performed here.
+
+## Coverage
+One ERC-20 token/spender pair, not a complete wallet scan. NFT approvals, Permit2, offchain signatures, compromised keys and unusual token behavior are excluded. Failed or stale RPC reads do not become zero allowances. The synthetic USDT example is visibly labeled. Live checks reveal queried addresses to RPC providers. No AI inference or model access is used; explanations are deterministic and inspectable in rules.json.
+
+## Attribution
+Original mechanism inspiration: Am I Cooked, The Graph category winner at ETHGlobal Lisbon 2026: https://ethglobal.com/showcase/am-i-cooked-thooh . No code from that project was copied. Existing alternatives include https://revoke.cash/ .
+
+TapeKit kernel is copied unmodified from the TapeOutProtocol/TapeKit main archive retrieved December 2, 2026, and included under its MIT license. See dist/vendor/tapekit/LICENSE and VENDOR.json. Local project code is MIT. Official network reference: https://web3.okx.com/onchainos/dev-docs/xlayer/developer/build-on-xlayer/network-information .
