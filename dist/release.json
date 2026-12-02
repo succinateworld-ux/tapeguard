@@ -2,7 +2,7 @@
   "version": "0.1.0",
   "kind": "local-build-manifest",
   "onchainPublished": false,
-  "createdAt": "2026-12-02T12:22:52.294Z",
+  "createdAt": "2026-12-02T17:05:39.806Z",
   "files": [
     {
       "path": "app.js",
@@ -21,12 +21,20 @@
       "sha256": "388d92ccaf7284902aa0c55615b5bfaa64f082854d418f8effd6b48dea9b50d3"
     },
     {
+      "path": "experience.js",
+      "sha256": "3597c916a3cc3139cd35c37bb6de288cb39a53865fc86b87e9d9890f77a00352"
+    },
+    {
       "path": "index.html",
-      "sha256": "bc32afa0a963496dcd253140dd9e69a53d12ff0de331561907ed6c6f0815f8eb"
+      "sha256": "67383edf6d3dbf4b02d90f6732997b602c44828227e3dfa3e07c9147610a3b4b"
     },
     {
       "path": "mark.svg",
       "sha256": "ea13822b0d9445b5aba21f7e19f1d3e198e2de42ffbbc194d0cd71efd3ae7f4f"
+    },
+    {
+      "path": "particle-field.js",
+      "sha256": "75f21190a1d7803ead15c6acb8e76ea3e195eed70d933b3f3a97437b9e94e1e6"
     },
     {
       "path": "rpc.js",
@@ -38,7 +46,7 @@
     },
     {
       "path": "style.css",
-      "sha256": "7f5e3f1075977f298a2817b52497360afaa9a0fd9c6628527499e1136a8dd929"
+      "sha256": "8341f5ec48fed24e51fbbaa60bbf4ac3b86f5ed3361f2c014e29edb0ed048cf9"
     },
     {
       "path": "tape.js",

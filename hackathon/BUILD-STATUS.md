@@ -2,6 +2,10 @@
 
 Status: working local preview, not submission ready. Source: project root; preview http://127.0.0.1:4318 .
 
+Latest redesign verification (December 2, 2026, 17:05 UTC): 18 core tests passed. Preview HTTP checks found all 28 required controls, 36 unique IDs, valid internal section links, and 28 served files matching both disk and the release manifest. HTTP-served app.js passed the pinned reference and its altered copy was blocked. The source hash remains e1da2b0c82355579db651b4b0056220c6eab4242e2ec4a3ac88a8bc9cd9f00f9. Reproduce with `node scripts/verify-preview.mjs` while the local server runs.
+
+The supplied landing page 2.mp4 informed a full black/green cinematic redesign with procedural particles, scroll morphs, scan effects and mobile navigation. Fixed reversed shader smoothstep bounds and preserved animation lifecycle after bfcache restoration. JavaScript syntax checks passed. These checks do not establish actual WebGL compilation, visual quality, mobile rendering or browser interaction. Browser control repeatedly stopped because it could not confidently determine the active URL, so current visual QA remains pending. Sites still reports version 0 and no live URL; source synchronization failed to connect to the hosting Git endpoint. No deployment is claimed.
+
 Implemented: clear ERC-20 allowance explanations; scoped two-operator reader; transaction preparation without sending; actual app-source clone challenge; release-manifest checking; official TapeKit read adapter; responsive dark interface with reduced-motion support; JSON receipts. No runtime AI inference.
 
 Executed checks: 18 project tests passed after the real-app clone implementation. They cover clone rejection, zero-only transaction encoding, allowance explanations, wrong-chain/stale-data/disagreement handling, malformed data and cancellation. RPC tests use explicitly mocked responses. They do not establish live network success.

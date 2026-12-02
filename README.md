@@ -6,6 +6,7 @@ X Layer ERC-20 permission explanations, an inert clone challenge with actual SHA
 Node 24 or newer. No package installation needed. Run `node scripts/release.mjs`, `node --test tests/*.test.mjs`, then `node scripts/serve.mjs`. Open http://127.0.0.1:4318 . The equivalent npm scripts are also available; on Windows PowerShell use npm.cmd if npm.ps1 is disabled.
 
 ## What is implemented
+- A cinematic green particle interface inspired by the supplied landing-page video: procedural WebGL artwork with a 2D fallback, scroll-dependent morphs, section reveals, mobile navigation, and pause/reduced-motion controls. Browser rendering of this redesign remains unverified because browser control could not establish the active URL.
 - Read one wallet/token/spender ERC-20 allowance at a specified recent block; check data agreement across RPC operators.
 - Explain zero, finite and unlimited allowance in ordinary language. Token symbols are untrusted display labels; contract addresses remain visible.
 - Prepare and download an exact `approve(spender, 0)` transaction request. This preview does not connect wallets, sign, send, or move funds.
@@ -15,6 +16,8 @@ Node 24 or newer. No package installation needed. Run `node scripts/release.mjs`
 
 ## Trust boundary and honest demo
 The shipped challenge reference and release manifest are local build pins, not published TapeOut anchors. This demonstrates integrity checking mechanics only. Do not describe it as TapeOut stopping a live theft. A compromised server can change both a verifier and its reference; use independently trusted release/publisher information and an independently trusted verifier. Even a correctly retrieved onchain file can contain malicious code. The current preview does not render any candidate HTML.
+
+With the local server running, `node scripts/verify-preview.mjs` checks served assets, release hashes, section links, required controls and the original/altered source comparison. It does not validate browser rendering, interaction, WebGL compilation or a live RPC read.
 
 Before submitting: publish an authorized TapeGuard release through TapeOut, establish a separately trusted release pin and publisher identity, verify real X Layer retrieval, record genuine network evidence, and capture the demo. Publishing prerequisites and costs are unresolved. No mainnet transaction has been authorized or performed here.
 
