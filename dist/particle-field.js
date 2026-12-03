@@ -5,7 +5,7 @@ precision highp float;
 attribute vec3 aSeed;
 uniform float uTime,uScene,uAspect,uDpr,uMobile;
 uniform vec2 uPointer;
-varying float vLight,vWhite,vAlpha;
+varying mediump float vLight,vWhite,vAlpha;
 const float TAU=6.28318530718;
 mat3 rotX(float a){float c=cos(a),s=sin(a);return mat3(1.,0.,0.,0.,c,s,0.,-s,c);}
 mat3 rotY(float a){float c=cos(a),s=sin(a);return mat3(c,0.,-s,0.,1.,0.,s,0.,c);}
@@ -43,13 +43,14 @@ void main(){
  gl_Position=vec4(pos.x*perspective*size/uAspect+xOffset,pos.y*perspective*size+yOffset,0.,1.);
  float facing=.45+.55*(pos.z+1.5)/3.;
  vLight=clamp(facing,0.,1.);vWhite=pow(aSeed.z,5.)*.8;
- float scan=exp(-pow((pos.y-sin(uTime*.3)*1.2)*7.,2.));
- vAlpha=(.16+.6*vLight)*(.5+.5*aSeed.z)+scan*.18;
- gl_PointSize=uDpr*(.75+1.5*aSeed.z)*perspective;
+ float scanDistance=(pos.y-sin(uTime*.3)*1.2)*7.;
+ float scan=exp(-scanDistance*scanDistance);
+ vAlpha=(.28+.65*vLight)*(.65+.35*aSeed.z)+scan*.18;
+ gl_PointSize=uDpr*(1.2+2.1*aSeed.z)*perspective;
 }`;
 const fragment=`
 precision mediump float;
-varying float vLight,vWhite,vAlpha;
+varying mediump float vLight,vWhite,vAlpha;
 void main(){vec2 p=gl_PointCoord-.5;float d=length(p);if(d>.5)discard;
  float core=1.-smoothstep(.05,.5,d);vec3 green=mix(vec3(.10,.48,.16),vec3(.47,1.,.18),vLight);
  vec3 color=mix(green,vec3(.8,1.,.78),vWhite);gl_FragColor=vec4(color,core*vAlpha);}`;
@@ -69,8 +70,9 @@ function cpuRenderer(canvas){
  return {resize(){},draw(time,scene,pointer,mobile){const w=canvas.width,h=canvas.height;ctx.clearRect(0,0,w,h);const size=Math.min(w,h)*(mobile?.31:.36),turn=time*.075+pointer.x*.1,ct=Math.cos(turn),st=Math.sin(turn);for(let i=0;i<count;i++){const t=i/count*Math.PI*2,p=(i*.61803398875%1)*Math.PI*2,r=1+.35*Math.cos(3*t+time*.16);let x=(r+.20*Math.cos(p))*Math.cos(2*t),y=(r+.20*Math.cos(p))*Math.sin(2*t)*.7,z=.48*Math.sin(3*t)+.2*Math.sin(p);if(scene>1){const k=Math.min(1,scene-1),a=1-2*(i*.61803398875%1),b=Math.sqrt(1-a*a);x=x*(1-k)+b*Math.cos(t)*k;y=y*(1-k)+a*k;z=z*(1-k)+b*Math.sin(t)*k;}const rx=x*ct-z*st,rz=x*st+z*ct,scale=3.8/(3.8-rz),alpha=.2+.6*(rz+1.5)/3;ctx.fillStyle=`rgba(139,247,92,${alpha})`;ctx.fillRect(w*(mobile?.5:.56)+rx*size*scale,h*.48-y*size*scale,1.2*scale,1.2*scale);}},dispose(){}};
 }
 export function createParticleField(originalCanvas){
- let canvas=originalCanvas,renderer;try{renderer=gpuRenderer(canvas);}catch{}
- if(!renderer){const replacement=canvas.cloneNode();canvas.replaceWith(replacement);canvas=replacement;renderer=cpuRenderer(canvas);}if(!renderer)throw Error('Canvas unavailable');
+ let canvas=originalCanvas,renderer;try{renderer=gpuRenderer(canvas);}catch(error){console.warn('TapeGuard particle renderer unavailable; using the 2D fallback.',error);}
+ if(renderer)canvas.dataset.renderer='webgl';
+ if(!renderer){const replacement=canvas.cloneNode();canvas.replaceWith(replacement);canvas=replacement;renderer=cpuRenderer(canvas);canvas.dataset.renderer='canvas2d';}if(!renderer)throw Error('Canvas unavailable');
  let frame=0,paused=false,visible=true,disposed=false,scene=0,mobile=innerWidth<760,dpr=1,last=0,elapsed=8;const pointer={x:0,y:0},target={x:0,y:0};
  function draw(){renderer.draw(elapsed,scene,pointer,mobile,dpr);}
  function animate(now){frame=0;if(disposed||paused||!visible)return;if(now-last>=32){elapsed+=Math.min((now-last)/1000,.05);last=now;pointer.x+=(target.x-pointer.x)*.04;pointer.y+=(target.y-pointer.y)*.04;draw();}frame=requestAnimationFrame(animate);}

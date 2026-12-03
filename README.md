@@ -24,7 +24,7 @@ Before submitting: publish an authorized TapeGuard release through TapeOut, esta
 
 `node scripts/prepare-tapeout.mjs` prepares a small source-anchor package under artifacts/tapeout-upload. It does not publish or sign anything. See hackathon/RELEASE-PUBLICATION.md for the exact handoff and readback flow. The intended onchain anchor stores a manifest and original source, while the complete animated interface remains on ordinary hosting.
 
-Current milestone: 29 tests pass; latest CLI live reads failed due network connectivity. Hosting still has no deployed URL. Five-user study, actual demo recording and submission remain pending. See hackathon/FINAL-SPRINT.md and hackathon/RUBRIC.md for the current evidence and blockers.
+Current milestone: 31 tests pass. Chrome verified the actual original/altered source, all 30 manifest files, a real allowance read and a real third-party TapeKit file read on December 3. Desktop and 390×844 phone emulation were inspected, including motion/menu controls. CLI live reads still fail due network connectivity; hosting has no deployed URL. Own-release publication, five-user study, actual demo recording and submission remain pending. See hackathon/BUILD-STATUS.md and hackathon/RUBRIC.md for evidence and limitations.
 
 ## Coverage
 One ERC-20 token/spender pair, not a complete wallet scan. NFT approvals, Permit2, offchain signatures, compromised keys and unusual token behavior are excluded. Failed or stale RPC reads do not become zero allowances. The synthetic USDT example is visibly labeled. Live checks reveal queried addresses to RPC providers. No AI inference or model access is used; explanations are deterministic and inspectable in rules.json.

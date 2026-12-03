@@ -27,7 +27,7 @@ The interface can remain on ordinary hosting. The small onchain package anchors 
 
 ## Demonstration and evidence
 
-Show one accepted live permission read, original source passing, the swapped unlimited-approval candidate blocked, and the real release receipt. At present, own-release publication and a successful current allowance read are PENDING. Historical December 2 TapeKit retrieval of 1.2.344.tape/index.html was from a third-party container; it is not the official TapeGuard release. Tests use explicit fixtures and are not evidence of mainnet success or real users.
+Chrome accepted a genuine allowance read on December 3 at block 77525185: zero allowance and balance for a public token-contract/SiteRegistry pair, with both operators agreeing. This is a public-contract example, not a user wallet or independent adoption. Chrome also accepted original app.js, blocked the altered source and verified all 30 build files. Own-release publication remains PENDING. TapeKit retrieval of 1.2.344.tape/index.html succeeded again December 3, but it is a third-party container, not the official TapeGuard release. The 31 automated tests use explicit fixtures; live-read claims are supported separately by saved genuine browser receipts.
 
 ## Proposed business model — unvalidated
 
