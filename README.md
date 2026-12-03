@@ -6,6 +6,7 @@ X Layer ERC-20 permission explanations, an inert clone challenge with actual SHA
 Node 24 or newer. No package installation needed. Run `node scripts/release.mjs`, `node --test tests/*.test.mjs`, then `node scripts/serve.mjs`. Open http://127.0.0.1:4318 . The equivalent npm scripts are also available; on Windows PowerShell use npm.cmd if npm.ps1 is disabled.
 
 ## What is implemented
+- Own-release mode verifies the independently pinned X Layer publisher, container and manifest SHA-256, then compares served files and retrieves original app.js through TapeKit. This mode remains inactive until an actual release is published and read back; tests use explicit fixtures.
 - A cinematic green particle interface inspired by the supplied landing-page video: procedural WebGL artwork with a 2D fallback, scroll-dependent morphs, section reveals, mobile navigation, and pause/reduced-motion controls. Browser rendering of this redesign remains unverified because browser control could not establish the active URL.
 - Read one wallet/token/spender ERC-20 allowance at a specified recent block; check data agreement across RPC operators.
 - Explain zero, finite and unlimited allowance in ordinary language. Token symbols are untrusted display labels; contract addresses remain visible.
@@ -20,6 +21,10 @@ The shipped challenge reference and release manifest are local build pins, not p
 With the local server running, `node scripts/verify-preview.mjs` checks served assets, release hashes, section links, required controls and the original/altered source comparison. It does not validate browser rendering, interaction, WebGL compilation or a live RPC read.
 
 Before submitting: publish an authorized TapeGuard release through TapeOut, establish a separately trusted release pin and publisher identity, verify real X Layer retrieval, record genuine network evidence, and capture the demo. Publishing prerequisites and costs are unresolved. No mainnet transaction has been authorized or performed here.
+
+`node scripts/prepare-tapeout.mjs` prepares a small source-anchor package under artifacts/tapeout-upload. It does not publish or sign anything. See hackathon/RELEASE-PUBLICATION.md for the exact handoff and readback flow. The intended onchain anchor stores a manifest and original source, while the complete animated interface remains on ordinary hosting.
+
+Current milestone: 29 tests pass; latest CLI live reads failed due network connectivity. Hosting still has no deployed URL. Five-user study, actual demo recording and submission remain pending. See hackathon/FINAL-SPRINT.md and hackathon/RUBRIC.md for the current evidence and blockers.
 
 ## Coverage
 One ERC-20 token/spender pair, not a complete wallet scan. NFT approvals, Permit2, offchain signatures, compromised keys and unusual token behavior are excluded. Failed or stale RPC reads do not become zero allowances. The synthetic USDT example is visibly labeled. Live checks reveal queried addresses to RPC providers. No AI inference or model access is used; explanations are deterministic and inspectable in rules.json.

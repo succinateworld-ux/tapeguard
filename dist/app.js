@@ -2,6 +2,7 @@ import {MAX,explain,formatAmount,revokeRequest,verifyBytes,sha256} from './core.
 import {checkPermission} from './rpc.js';
 import {readTapeFile} from './tape.js';
 import {makeAlteredSource,ORIGINAL_ACTION} from './demo.js';
+import {loadTrustedRelease,readTrustedApp,compareReleaseFiles} from './release-verifier.js';
 const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let controller,requestId=0,current=null,receipts=[];
 const download=(filename,data,type='application/json')=>{const url=URL.createObjectURL(new Blob([typeof data==='string'?data:JSON.stringify(data,(_,v)=>typeof v==='bigint'?v.toString():v,2)],{type}));const a=document.createElement('a');a.href=url;a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
@@ -17,15 +18,29 @@ $('permission-form').addEventListener('submit',async event=>{event.preventDefaul
 $('cancel').onclick=invalidate;
 $('sample').onclick=()=>{invalidate();renderResult({owner:'0x1111111111111111111111111111111111111111',token:'0x2222222222222222222222222222222222222222',spender:'0x3333333333333333333333333333333333333333',symbol:'USDT',decimals:6,allowance:MAX,balance:250000000n,coverage:'Fictional example only; no addresses were queried.'},true);};
 const log=(text,type='')=>{const li=document.createElement('li');li.textContent=text;li.className=type;$('trace').append(li);};
-async function fixture(){const response=await fetch('./app.js',{cache:'no-store'});if(!response.ok)throw Error('The app source could not be read.');const original=await response.text();const anchor=await fetch('./challenge-reference.json',{cache:'no-store'});if(!anchor.ok)throw Error('The pinned demo reference is unavailable.');const ref=await anchor.json();if(ref.kind!=='local-build-reference'||ref.path!=='app.js')throw Error('Unexpected trust reference.');return {original,ref};}
+async function releaseTrust(){const response=await fetch('./release-trust.json',{cache:'no-store'});if(!response.ok)throw Error('The release trust configuration is unavailable.');return response.json();}
+async function fixture(){
+ const trust=await releaseTrust();
+ if(trust.status==='published'){const release=await loadTrustedRelease(trust);const original=await readTrustedApp(release);const entry=release.manifest.files.find(file=>file.path==='app.js');return {original,ref:{...entry,onchain:true,reference:release.reference}};}
+ if(trust.status!=='unpublished')throw Error('Unknown release trust state. No fallback was accepted.');
+ const response=await fetch('./app.js',{cache:'no-store'});if(!response.ok)throw Error('The app source could not be read.');const original=await response.text();const anchor=await fetch('./challenge-reference.json',{cache:'no-store'});if(!anchor.ok)throw Error('The pinned demo reference is unavailable.');const ref=await anchor.json();if(ref.kind!=='local-build-reference'||ref.path!=='app.js')throw Error('Unexpected trust reference.');return {original,ref:{...ref,onchain:false}};
+}
+async function verifyPublishedBuild(){
+ const release=await loadTrustedRelease(await releaseTrust());
+ const result=await compareReleaseFiles(release,async path=>{const response=await fetch('./'+path,{cache:'no-store'});if(!response.ok)throw Error('Cannot read '+path);return new Uint8Array(await response.arrayBuffer());});
+ return result;
+}
+let publishedBuildReceipt;
+$('verify-tape-release').onclick=async()=>{const button=$('verify-tape-release'),status=$('trusted-release-state');button.disabled=true;publishedBuildReceipt=null;$('download-release-proof').disabled=true;status.textContent='Checking the pinned publisher, container, manifest and served files…';try{const result=await verifyPublishedBuild();publishedBuildReceipt={kind:'tapeout-release-comparison',checkedAt:new Date().toISOString(),...result};const changed=result.results.filter(file=>!file.accepted);status.textContent=result.accepted?`${result.results.length} files match the pinned TapeOut release. Container: ${result.reference.container}. Publisher: ${result.reference.publisher}. This establishes byte integrity, not code safety.`:'BLOCKED: changed files: '+changed.map(file=>file.path).join(', ');$('download-release-proof').disabled=false;}catch(error){status.textContent='NOT VERIFIED: '+error.message;}finally{button.disabled=false;}};
+$('download-release-proof').onclick=()=>{if(publishedBuildReceipt)download('tapeguard-published-release-check.json',publishedBuildReceipt);};
 async function runVerification(clone){
  const button=$(clone?'verify-clone':'verify-original'),state=$(clone?'clone-state':'original-state');button.disabled=true;state.className='verification-state';state.textContent='Reading and hashing candidate bytes…';
  try{const {original,ref}=await fixture();const altered=makeAlteredSource(original);const candidate=clone?altered:original;
  $('payload-detail').textContent='FILE: TapeGuard app.js, actual application source\nORIGINAL: approve(spender, 0)\nALTERED: approve(0xffffffffffffffffffffffffffffffffffffffff, maximum uint256)\nBoth candidates are handled as text. No candidate is executed.\n\nOriginal action:\n'+ORIGINAL_ACTION+'\n\nSwapped action:\n'+altered.match(/const tx=\{[^;]+;/)?.[0];
- log(`${clone?'Altered copy':'Original'}: read ${new TextEncoder().encode(candidate).length} candidate bytes. Reference: local build pin, not TapeOut.`);
+ log(`${clone?'Altered copy':'Original'}: read ${new TextEncoder().encode(candidate).length} candidate bytes. Reference: ${ref.onchain?"independently pinned TapeOut release":"local build pin, not TapeOut"}.`);
  const result=await verifyBytes(candidate,ref.sha256);log('Expected SHA-256: '+result.expected);log('Actual SHA-256: '+result.actual);
- const label=result.accepted?'PASS · bytes match the local reference.':'BLOCKED · candidate changed. Do not render or trust it.';log(label,result.accepted?'pass':'fail');state.textContent=label;state.className='verification-state '+(result.accepted?'pass':'fail');
- const receipt={kind:'local-integrity-demonstration',onchainVerified:false,candidate:clone?'altered-app-source':'original-app-source',file:'app.js',checkedAt:new Date().toISOString(),...result,rendered:false,executed:false,walletCalls:0,limits:'Reference and verifier must be independently trusted. This is not a deployed TapeOut proof or a malware verdict.'};receipts.push(receipt);$('download-proof').disabled=false;
+ const label=result.accepted?(ref.onchain?'PASS: bytes match the pinned TapeOut release.':'PASS: bytes match the local reference.'):'BLOCKED · candidate changed. Do not render or trust it.';log(label,result.accepted?'pass':'fail');state.textContent=label;state.className='verification-state '+(result.accepted?'pass':'fail');
+ const receipt={kind:ref.onchain?'tapeout-integrity-demonstration':'local-integrity-demonstration',onchainVerified:ref.onchain,reference:ref.reference||null,candidate:clone?'altered-app-source':'original-app-source',file:'app.js',checkedAt:new Date().toISOString(),...result,rendered:false,executed:false,walletCalls:0,limits:'Reference and verifier must be independently trusted. Onchain verification is indicated separately. Byte integrity is not a malware verdict.'};receipts.push(receipt);$('download-proof').disabled=false;
  }catch(error){state.textContent='Check unavailable: '+error.message;log('UNVERIFIED: '+error.message,'fail');}finally{button.disabled=false;}
 }
 $('verify-original').onclick=()=>runVerification(false);$('verify-clone').onclick=()=>runVerification(true);

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "status": "unpublished",
+  "chainId": 196,
+  "name": null,
+  "container": null,
+  "publisher": null,
+  "manifestPath": "tapeguard-release.json",
+  "manifestSha256": null,
+  "notice": "No official TapeGuard onchain release is pinned. Independently verify the publisher, container and release hash before configuring this file."
+}

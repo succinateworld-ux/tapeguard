@@ -8,5 +8,6 @@ export async function readTapeFile(name,path){
  // TapeKit checks retrieved bytes against the onchain file hash. Reject unknown API shapes.
  const bytes=file?.verified===true&&file.bytes instanceof Uint8Array?file.bytes:null;
  if(!bytes)throw Error('Unsupported TapeKit file response. No content was accepted.');
- return {name,path,bytes,sha256:await sha256(bytes),declaredSha256:file.declaredSha,byteLength:bytes.length,container:result.container,block:result.block,chainId:result.chainId,source:'Official TapeKit kernel / X Layer',checkedAt:new Date().toISOString(),officialTapeGuardRelease:false};
+ const hash=await sha256(bytes);if(String(file.declaredSha).toLowerCase().replace(/^0x/,'')!==hash)throw Error('The independently computed file hash differs from the onchain declaration.');
+ return {name,path,bytes,sha256:hash,declaredSha256:file.declaredSha,byteLength:bytes.length,container:result.container,publisher:result.holder,block:result.block,chainId:result.chainId,source:'Official TapeKit kernel / X Layer',checkedAt:new Date().toISOString(),officialTapeGuardRelease:false};
 }

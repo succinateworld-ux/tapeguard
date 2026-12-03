@@ -1,0 +1,55 @@
+# TapeGuard — submission draft
+
+Status: NOT READY. Prepared December 3, 2026. Do not submit with pending links or claim the planned release is live. The exact current form fields could not be read through the web tool; this draft follows the official event requirements.
+
+## Project description
+
+TapeGuard helps X Layer users understand one ERC-20 spending permission and checks whether application files match an independently trusted TapeOut release. It combines plain-language explanations with an explicit source-integrity check. A familiar button label is not proof that its underlying transaction request is unchanged.
+
+## Problem and target users
+
+An ERC-20 allowance can remain after someone leaves an app. Users may misunderstand what the spender can do, while a copied interface may hide a changed transaction request. The initial audience is X Layer users reviewing existing permissions and application teams distributing verifiable releases. No independent demand or adoption has been established yet.
+
+## Current working implementation
+
+- Read-only allowance reader for one owner, token and spender; pins one block and requires agreement between two RPC operators. Wrong network, mismatched block evidence, stale/future data and malformed values are rejected.
+- Deterministic explanations of zero, limited and unlimited allowance. Unlimited permission is not labeled proof of a scam.
+- Prepare/download an exact approve-zero transaction request; no wallet connection, signing or transaction sending.
+- Actual application source and an intentionally altered text copy are compared using SHA-256. Neither candidate is executed.
+- Official TapeKit read adapter and a publisher/container/release-hash verifier. Own-release mode is implemented and tested with fixtures, but not activated without a genuine published release and successful readback.
+- Procedural particle interface, mobile navigation and reduced-motion controls; latest browser QA remains pending.
+
+## Why TapeOut is central
+
+The intended release manifest and original app source are stored in a TapeOut container on X Layer. TapeKit verifies retrieved bytes against onchain file records. TapeGuard additionally checks the independently pinned publisher, container and manifest SHA-256, then compares served files against that release. A valid file in an unrelated container cannot satisfy this trust reference. The verifier and initial trust pointer must be independently trusted; a compromised page can fake its own badge. Integrity is not a code-safety audit.
+
+The interface can remain on ordinary hosting. The small onchain package anchors release integrity rather than uploading every animation asset. Official rules allow interfaces offchain: https://web3.okx.com/xlayer/build-x-series
+
+## Demonstration and evidence
+
+Show one accepted live permission read, original source passing, the swapped unlimited-approval candidate blocked, and the real release receipt. At present, own-release publication and a successful current allowance read are PENDING. Historical December 2 TapeKit retrieval of 1.2.344.tape/index.html was from a third-party container; it is not the official TapeGuard release. Tests use explicit fixtures and are not evidence of mainnet success or real users.
+
+## Proposed business model — unvalidated
+
+Keep individual permission checks free. Explore paid integration/support for teams that want release verification, version history and clearer permission explanations in their own applications. Pricing, willingness to pay and repeat demand remain hypotheses. No revenue, customer count or traction is claimed.
+
+## Acquisition and retention hypothesis
+
+Teach users through a short original/altered-code demonstration in relevant X Layer communities, with one clear invitation to try the check. Seek consented feedback from five independent testers before making usability claims. Teams may return when publishing a release; users may return when reviewing permissions after using a new application. Outreach and results are not yet completed.
+
+## Original work and attribution
+
+Built during the event: original TapeGuard application, scoped allowance reader, transparent explanations, source-tampering challenge, release-trust verifier, receipts, packaging and UI. Mechanism inspiration: Am I Cooked, https://ethglobal.com/showcase/am-i-cooked-thooh . No code copied from that submission. Official TapeKit kernel is vendored unmodified under MIT, attributed in README.md and VENDOR.json. Original application code is MIT. AI assistance was used in development and preparation; no AI inference is used at runtime. Confirm any form-specific AI disclosure requirement before submission.
+
+## Required links and identity — pending completion
+
+- Public working application: PENDING (local preview is not a judge-accessible URL).
+- Public source repository: PENDING (local Git exists; hosting source push is blocked).
+- Demo video, no more than three minutes recommended: PENDING.
+- Own TapeOut name, publisher, container and release hash: PENDING; use verified publication receipt only.
+- Team/contact details and eligibility: confirm actual information; do not invent or infer.
+- New work and limitations: as described above; update all claims after final verification.
+
+## Submission timing
+
+Target December 6, 2026 for a buffer. The official page checked December 3 lists a provisional deadline of December 7, 23:59 UTC, which is December 8, 00:59 Lagos. Recheck before submitting. No form has been submitted and no confirmation receipt exists.

@@ -2,11 +2,11 @@
   "version": "0.1.0",
   "kind": "local-build-manifest",
   "onchainPublished": false,
-  "createdAt": "2026-12-02T17:05:39.806Z",
+  "createdAt": "2026-12-03T10:19:39.268Z",
   "files": [
     {
       "path": "app.js",
-      "sha256": "e1da2b0c82355579db651b4b0056220c6eab4242e2ec4a3ac88a8bc9cd9f00f9"
+      "sha256": "ec2d2e786c97bfaaded0b8ec2e203a79807c3c3a0b23ee3214bd629ed4a3965e"
     },
     {
       "path": "core.js",
@@ -26,7 +26,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "67383edf6d3dbf4b02d90f6732997b602c44828227e3dfa3e07c9147610a3b4b"
+      "sha256": "4be5f33452eab474f4e3ef020fc299107b32d772046c062f2b608e3325a94eb3"
     },
     {
       "path": "mark.svg",
@@ -37,8 +37,16 @@
       "sha256": "75f21190a1d7803ead15c6acb8e76ea3e195eed70d933b3f3a97437b9e94e1e6"
     },
     {
+      "path": "release-trust.json",
+      "sha256": "ac813a502fb6c39d779417a746165fff4559694d197ba40a12dff7edc3298543"
+    },
+    {
+      "path": "release-verifier.js",
+      "sha256": "a6e48b62e9302c0c0584fb7eebfbaac64399ce4bee2311bfe79ec167c26b9590"
+    },
+    {
       "path": "rpc.js",
-      "sha256": "02cef193c80beaf1ec44adbe8b02b344aa8feb993710c1354f3e9ea1883d691a"
+      "sha256": "7782d8a573fac2c49769f372b484798e27defa9d47277cdd634da6a4204bc78b"
     },
     {
       "path": "rules.json",
@@ -46,11 +54,11 @@
     },
     {
       "path": "style.css",
-      "sha256": "8341f5ec48fed24e51fbbaa60bbf4ac3b86f5ed3361f2c014e29edb0ed048cf9"
+      "sha256": "eb2a51a6fbed2865d3bf956a0b28325754b1667066966125cf60b9c6d75b5f0b"
     },
     {
       "path": "tape.js",
-      "sha256": "51268a457f61be69510fb820cb5f70209689f458a4bfb1c72db041566a18ded6"
+      "sha256": "b7734a1ee4077286328d6ce684161e61903e02e024386b6b522c7d142b4bdab6"
     },
     {
       "path": "vendor/tapekit/abi.js",
@@ -114,7 +122,7 @@
     },
     {
       "path": "challenge-reference.json",
-      "sha256": "ada73d9baea61033837cc5f9d7715701b93b48565a9135f6be27b52bb31c8d99"
+      "sha256": "4192220da65085a0200ddeef8dd5e425b1b3dfb86d91ac99d5098386ec979042"
     }
   ]
 }

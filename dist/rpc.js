@@ -10,8 +10,11 @@ export async function checkPermission(input,signal){
   const call=data=>rpc(url,'eth_call',[{to:token,data},block],signal);
   const [code,allowance,balance,precision,header]=await Promise.all([rpc(url,'eth_getCode',[token,block],signal),call(allowanceCall(owner,spender)),call(balanceCall(owner)),call('0x313ce567'),rpc(url,'eth_getBlockByNumber',[block,false],signal)]);
   if(code==='0x')throw Error('No token contract exists at this address on X Layer.');
+  if(typeof code!=='string'||!/^0x(?:[0-9a-f]{2})+$/i.test(code))throw Error('The node returned invalid contract bytecode.');
   const decimals=Number(uint(precision));if(decimals>36)throw Error('This token uses unsupported precision.');
-  if(!header||!/^0x[0-9a-f]{64}$/i.test(header.hash))throw Error('Missing block evidence.');const timestamp=Number(BigInt(header.timestamp));const now=Date.now()/1000;if(timestamp<now-300||timestamp>now+60)throw Error('The node returned stale or future block data.');
+  if(!header||!/^0x[0-9a-f]{64}$/i.test(header.hash))throw Error('Missing block evidence.');
+  if(typeof header.number!=='string'||!/^0x[0-9a-f]+$/i.test(header.number)||BigInt(header.number)!==BigInt(block))throw Error('The node returned evidence for the wrong block.');
+  const timestamp=Number(BigInt(header.timestamp));const now=Date.now()/1000;if(timestamp<now-300||timestamp>now+60)throw Error('The node returned stale or future block data. Check the device clock and retry; no permission verdict was accepted.');
   return {allowance:uint(allowance).toString(),balance:uint(balance).toString(),decimals,blockHash:header.hash.toLowerCase(),timestamp};
  }));
  if(JSON.stringify(rows[0])!==JSON.stringify(rows[1]))throw Error('The two RPC endpoints disagree. No spending result was accepted.');
