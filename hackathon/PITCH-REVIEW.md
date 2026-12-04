@@ -1,0 +1,15 @@
+# TapeGuard captioned pitch review
+
+The current review artifact is `artifacts/pitch/TapeGuard-Pitch-WITH-SOUND.mp4` (1920 × 1080, 30 fps, 2:08.733). This is an animated, narrated and captioned review film assembled from original product screenshots and genuine recorded receipts. It is not a continuous screen recording. The public hexgrad/Kokoro-TTS demo generated all twelve voice sections with the US Heart voice at no charge; the generated WAV files and their scene mapping are preserved in `artifacts/pitch`. The original silent export remains as a source artifact. The copy in the user's Videos folder is updated with sound.
+
+The governing idea is “Same button. Different code.” The cut introduces the permission problem, shows the actual application, explains a clearly labeled fictional unlimited-USDT example, and presents the real original-source pass and altered-source rejection. It then shows the verified third-party TapeKit read, the pending own-release anchor, the scope limits, and the proposed audience and business model.
+
+All product captures were taken from the actual working preview through the Computer Use skill. Browser chrome and unrelated tabs are cropped out. The 1366-pixel-wide captures are not enlarged. The RPC and TapeKit diagrams reproduce the saved December 3 receipts; they are labeled as recorded results, not freshly running checks.
+
+No candidate source was executed, no wallet connected, and no funds moved. The original/altered comparison uses a local expected reference. The third-party TapeOut read does not authenticate TapeGuard itself. Our own published, independently pinned release remains pending. No user adoption, revenue or AI inference is claimed.
+
+The script and edit draw on the organizer-confirmed problem / product / mechanism / evidence structure of the shortlisted ETHGlobal projects in `PITCH-CREATIVE-BRIEF.md`. Their videos were not fully watched, so this is not described as a measured recreation of their editing style. No entrant footage or music has been reused.
+
+The review cut has not been submitted. User viewing and approval remain required before submission. Narration is complete. A continuous interaction capture, publication of our own release, and public demo hosting remain open for the final submission version.
+
+Reproduction: `node scripts/render-pitch.mjs --prepare` prepares scene text; `node scripts/render-pitch.mjs` renders the captioned source cut. `node scripts/add-pitch-narration.mjs` validates all twelve saved voice WAVs, fits each to its scene, assembles a separate PCM soundtrack and muxes it into the existing video without changing its image stream. The soundtrack uses gain adjustment and a limiter. `sound-verification.json` records the decoded file and level checks; `audio-audit-transcript.txt` is an independent local speech-recognition spot check of the opening, blocked result and closing. The optional PowerShell script records the earlier, unsuccessful local speech approach; it does not change system policy.

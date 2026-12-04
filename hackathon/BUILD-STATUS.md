@@ -1,4 +1,8 @@
-# Build evidence — December 2, 2026
+# Build evidence
+
+December 4, 2026 completion check: all 31 application tests passed again. The 1920×1080 pitch now has twelve complete Kokoro/Heart narration segments, captions and a 128.733-second duration. The final H.264/AAC file decodes without errors; mean audio level is -18.3 dB and peak -4.4 dB. An independent local whisper.cpp check recognized the opening, altered-source rejection, no-funds-moved statement and closing. File: artifacts/pitch/TapeGuard-Pitch-WITH-SOUND.mp4; a matching copy is in the user's Videos folder. This is an animated film using genuine product still captures and recorded receipt diagrams, not a continuous interaction recording. No adoption is claimed.
+
+December 4 publication check: Sites project appgprj_6b10075d9970819192cb98ece91633a8 remains version 0, owner-only, with no live URL. A newly issued repository credential and the supported source helper again failed to connect to git.chatgpt-team.site:443. No Site version or deployment was fabricated. Own TapeOut publication still awaits an owned name/container/publisher and reviewed costs. Registration identity fields remain unconfirmed. No submission has been sent.
 
 Status: working local preview, not submission ready. Source: project root; preview http://127.0.0.1:4318 .
 

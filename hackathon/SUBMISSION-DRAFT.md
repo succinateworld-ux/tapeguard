@@ -1,6 +1,6 @@
 # TapeGuard — submission draft
 
-Status: NOT READY. Prepared December 3, 2026. Do not submit with pending links or claim the planned release is live. The exact current form fields could not be read through the web tool; this draft follows the official event requirements.
+Status: links and registration identity still pending. Updated December 4, 2026. Do not submit with pending links or claim the planned release is live. The actual Google Form was inspected through Chrome: full name, nationality, 256×256 logo, Telegram handle, project X account, team email, team size (maximum four), factual team background, elevator pitch, GitHub URL and a maximum-three-minute video URL are required. A website link is also available. The saved form is a draft, not a submitted entry.
 
 ## Project description
 
@@ -17,11 +17,11 @@ An ERC-20 allowance can remain after someone leaves an app. Users may misunderst
 - Prepare/download an exact approve-zero transaction request; no wallet connection, signing or transaction sending.
 - Actual application source and an intentionally altered text copy are compared using SHA-256. Neither candidate is executed.
 - Official TapeKit read adapter and a publisher/container/release-hash verifier. Own-release mode is implemented and tested with fixtures, but not activated without a genuine published release and successful readback.
-- Procedural particle interface, mobile navigation and reduced-motion controls; latest browser QA remains pending.
+- Procedural particle interface, mobile navigation and reduced-motion controls. Desktop and 390×844 phone emulation were inspected on December 3; this is not a physical-device performance or comprehensive accessibility audit.
 
 ## Why TapeOut is central
 
-The intended release manifest and original app source are stored in a TapeOut container on X Layer. TapeKit verifies retrieved bytes against onchain file records. TapeGuard additionally checks the independently pinned publisher, container and manifest SHA-256, then compares served files against that release. A valid file in an unrelated container cannot satisfy this trust reference. The verifier and initial trust pointer must be independently trusted; a compromised page can fake its own badge. Integrity is not a code-safety audit.
+The implemented own-release verifier is designed to read a release manifest and original app source from a TapeOut container on X Layer. Our own publication is pending; the prepared package has not been uploaded. TapeKit verifies retrieved bytes against onchain file records. TapeGuard additionally checks the independently pinned publisher, container and manifest SHA-256, then compares served files against that release. A valid file in an unrelated container cannot satisfy this trust reference. The verifier and initial trust pointer must be independently trusted; a compromised page can fake its own badge. Integrity is not a code-safety audit.
 
 The interface can remain on ordinary hosting. The small onchain package anchors release integrity rather than uploading every animation asset. Official rules allow interfaces offchain: https://web3.okx.com/xlayer/build-x-series
 
@@ -45,7 +45,7 @@ Built during the event: original TapeGuard application, scoped allowance reader,
 
 - Public working application: PENDING (local preview is not a judge-accessible URL).
 - Public source repository: PENDING (local Git exists; hosting source push is blocked).
-- Demo video, no more than three minutes recommended: PENDING.
+- Demo video: narrated/captioned MP4 complete, 2:08.733, at artifacts/pitch/TapeGuard-Pitch-WITH-SOUND.mp4. Public viewing URL still pending. It uses genuine product still captures and receipt diagrams, not a continuous screen recording.
 - Own TapeOut name, publisher, container and release hash: PENDING; use verified publication receipt only.
 - Team/contact details and eligibility: confirm actual information; do not invent or infer.
 - New work and limitations: as described above; update all claims after final verification.
