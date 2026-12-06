@@ -4,6 +4,8 @@ X Layer ERC-20 permission explanations, an inert clone challenge with actual SHA
 
 ## Public demo
 
+Public source repository: https://github.com/succinateworld-ux/tapeguard . Published December 6, 2026 with the original Git history and all 30 release file hashes verified.
+
 Live application: https://silly-biscotti-d08ac3.netlify.app . Verified without login on December 6, 2026. The exact release manifest and all 30 served file hashes match the prepared release; original and altered source bytes were checked against the served reference hash. Public browser rendering and interactive flows were not retested during that HTTP verification.
 
 Watch the narrated 2:09 prototype demonstration: https://youtu.be/qSSiJBljNbE . Published publicly on December 5, 2026. The edited video uses genuine application screenshots and recorded technical receipts, with AI-generated narration. It is not a continuous screen recording. TapeGuard's own independently pinned TapeOut release remains unpublished; the demonstrated TapeKit read uses a third-party container.
@@ -34,7 +36,7 @@ Next integration milestone: publish an authorized TapeGuard release through Tape
 
 `node scripts/prepare-tapeout.mjs` prepares a small source-anchor package under artifacts/tapeout-upload. It does not publish or sign anything. See hackathon/RELEASE-PUBLICATION.md for the exact handoff and readback flow. The intended onchain anchor stores a manifest and original source, while the complete animated interface remains on ordinary hosting.
 
-Current milestone: all 31 tests passed on December 4. Chrome verified the actual original/altered source, all 30 manifest files, a real allowance read and a real third-party TapeKit file read on December 3. The narrated public demo and its X/LinkedIn announcements are complete. CLI live reads and GitHub pushes fail due network connectivity. The public Netlify application is verified at https://silly-biscotti-d08ac3.netlify.app . Public GitHub repository publication, own-release publication, independent user validation and registration completion remain pending. See hackathon/BUILD-STATUS.md and hackathon/RUBRIC.md for evidence and limitations.
+Current milestone: all 31 tests passed on December 4. Chrome verified the actual original/altered source, all 30 manifest files, a real allowance read and a real third-party TapeKit file read on December 3. The narrated public demo and its X/LinkedIn announcements are complete. CLI live reads and GitHub pushes fail due network connectivity. The public Netlify application is verified at https://silly-biscotti-d08ac3.netlify.app . Public source is published at https://github.com/succinateworld-ux/tapeguard . Own TapeOut release publication, independent user validation and registration completion remain pending. See hackathon/BUILD-STATUS.md and hackathon/RUBRIC.md for evidence and limitations.
 
 ## Users and proposed business model
 

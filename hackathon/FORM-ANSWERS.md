@@ -26,7 +26,7 @@ Demo video URL: https://youtu.be/qSSiJBljNbE (public, published December 5, 2026
 
 Demo announcements: https://x.com/Succinate_World/status/2129299113347010820 and https://lnkd.in/p/eer-ey7Y . These are project announcements, not independent-user validation.
 
-Repository URL: pending public source publication.
+Repository URL: https://github.com/succinateworld-ux/tapeguard (public source repository verified December 6, 2026; all 30 release hashes match).
 
 Application URL: https://silly-biscotti-d08ac3.netlify.app (public access verified without authentication on December 6, 2026; release manifest and all 30 served file hashes match the prepared release).
 

@@ -1,16 +1,19 @@
-# TapeGuard final closeout - December 6, 2026
+# TapeGuard registration closeout - December 6, 2026
 
-Official submission form: https://forms.gle/EoDNbxQ65dev1wFd9
-Official requirements: https://web3.okx.com/xlayer/build-x-series
-Deadline last rechecked: December 7, 2026, 23:59 UTC (December 8, 00:59 Lagos); provisional in the FAQ.
+Project materials and all requested answer fields are complete. The entry is NOT SUBMITTED until the Google Form returns its confirmation.
 
-Completed: public application https://silly-biscotti-d08ac3.netlify.app; exact release manifest and all 30 public file hashes; public 2:08.733 demo https://youtu.be/qSSiJBljNbE; logo; genuine integration and source-tampering receipts; truthful project description; prepared source and submission package.
+- Public source: https://github.com/succinateworld-ux/tapeguard
+- Public application: https://silly-biscotti-d08ac3.netlify.app
+- Public demo video: https://youtu.be/qSSiJBljNbE (2:08.733)
+- Official form: https://forms.gle/EoDNbxQ65dev1wFd9
+- Official requirements: https://web3.okx.com/xlayer/build-x-series
 
-Still required before submission:
-1. Publish the prepared source to an actual accessible public GitHub repository and insert that repository URL.
-2. Applicant details are complete: solo entry confirmed; contact fields are in the private registration materials.
-3. Use the authenticated Google Form, upload the 256x256 logo, review the prepared answers and submit. Retain the actual confirmation and time.
+GitHub publication preserves the original Git history. All 30 source release hashes and all 30 public website release hashes match the prepared release. The source reference accepts original bytes and rejects altered bytes by hash. Public browser rendering and interaction were not retested in this HTTP check.
 
-Browser control and authenticated GitHub tools are unavailable in the current session. Unauthenticated access to the file-upload form returned 401. Do not claim that local files, a ZIP or the Netlify website substitute for the explicitly required GitHub repository field. Do not fabricate a submission receipt.
+Complete the entry by reviewing the private answer sheet, uploading the prepared 256x256 logo, and submitting from the applicant's signed-in Google browser. Confirm actual eligibility and participation terms during that review. Browser control remains unavailable in the current session.
 
-Feature freeze: preserve the deployed release bytes and interface. No paid service, mainnet publication, wallet signature or additional onchain release is needed to prepare this truthful prototype submission. Own TapeOut release remains unpublished and user validation count remains zero.
+Private answers: artifacts/submission/TapeGuard-FINAL-FORM-ANSWERS.txt. Final archive: artifacts/TapeGuard-submission-FINAL.zip. No passwords, tokens or private registration details are included in the public source.
+
+Deadline last rechecked December 6: December 7, 2026, 23:59 UTC (December 8, 00:59 Lagos); provisional in the official FAQ.
+
+Feature freeze: leave deployed dist bytes unchanged. Own TapeOut release remains unpublished; genuine TapeKit retrieval evidence is for a third-party container. Independent user validation count remains zero. No mainnet publication, wallet signature or paid service is part of this closeout.
