@@ -9,6 +9,10 @@ Watch the narrated 2:09 prototype demonstration: https://youtu.be/qSSiJBljNbE . 
 ## Run
 Node 24 or newer. No package installation needed. Run `node scripts/release.mjs`, `node --test tests/*.test.mjs`, then `node scripts/serve.mjs`. Open http://127.0.0.1:4318 . The equivalent npm scripts are also available; on Windows PowerShell use npm.cmd if npm.ps1 is disabled.
 
+## Render hosting
+
+`render.yaml` configures a Render Static Site with publish directory `dist`. Its build command, `node scripts/verify-static-release.mjs`, verifies all pinned deployment bytes before publishing. See [Render deployment status and settings](hackathon/RENDER-DEPLOY.md). Configuration is prepared; no Render deployment URL is claimed until a service and successful deployment are verified.
+
 ## What is implemented
 - Own-release mode verifies the independently pinned X Layer publisher, container and manifest SHA-256, then compares served files and retrieves original app.js through TapeKit. This mode remains inactive until an actual release is published and read back; tests use explicit fixtures.
 - A cinematic green particle interface inspired by the supplied landing-page video: procedural WebGL artwork with a 2D fallback, scroll-dependent morphs, section reveals, mobile navigation, and pause/reduced-motion controls. Desktop and 390×844 phone emulation were inspected in Chrome on December 3, including menu and motion controls. Physical-device performance and a comprehensive accessibility audit remain untested.

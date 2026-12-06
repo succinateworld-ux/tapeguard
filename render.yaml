@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: tapeguard
+    runtime: static
+    branch: main
+    autoDeployTrigger: commit
+    buildCommand: node scripts/verify-static-release.mjs
+    staticPublishPath: ./dist
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: no-cache
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: no-referrer
+      - path: /*
+        name: Content-Security-Policy
+        value: "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://rpc.xlayer.tech https://xlayerrpc.okx.com https://xlayer.drpc.org https://196.rpc.thirdweb.com; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'"
