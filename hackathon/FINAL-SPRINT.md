@@ -1,11 +1,16 @@
-# TapeGuard completion sequence
+# TapeGuard final closeout - December 6, 2026
 
-Working date December 3, 2026. Target submit December 6; official provisional deadline December 7, 23:59 UTC (December 8, 00:59 Lagos). Source: https://web3.okx.com/xlayer/build-x-series
+Official submission form: https://forms.gle/EoDNbxQ65dev1wFd9
+Official requirements: https://web3.okx.com/xlayer/build-x-series
+Deadline last rechecked: December 7, 2026, 23:59 UTC (December 8, 00:59 Lagos); provisional in the FAQ.
 
-1. December 3: publish the small own-release anchor, independently read it back, pin publisher/container/release, and prove current served files and original/altered candidates. Current blocker: no confirmed owned container or publication authorization/cost; CLI network cannot reach X Layer. Prepared package is not a deployment.
-2. December 3–4: get an accepted current allowance read, verify desktop/mobile/keyboard/reduced-motion/error flows, fix observed failures, and publish the app. Current blocker: hosting Git connection fails; browser control has repeatedly been unable to establish the active URL. Do not claim QA or deployment without evidence.
-3. December 4: five consented independent usability sessions, log actual results and fix critical confusion. Recruitment pending; do not fabricate participants.
-4. December 5: capture an actual 120–150 second demo, add narration/captions, verify all claims against evidence, and test video access unsigned-in. Script is prepared; no recording exists.
-5. December 6: complete exact submission fields with real team/eligibility information, verify working app/source/video links, check organizer deadline, submit and retain the actual confirmation. No submission yet.
+Completed: public application https://silly-biscotti-d08ac3.netlify.app; exact release manifest and all 30 public file hashes; public 2:08.733 demo https://youtu.be/qSSiJBljNbE; logo; genuine integration and source-tampering receipts; truthful project description; prepared source and submission package.
 
-Feature freeze: preserve one-token/one-spender scope, read-only checks, approve-zero preparation, explicit source-integrity demo, transparent explanations and honest receipts. Do not add custody, unrestricted signing, blanket safety claims or an unnecessary AI dependency.
+Still required before submission:
+1. Publish the prepared source to an actual accessible public GitHub repository and insert that repository URL.
+2. Confirm the applicant's Telegram @username and actual team size, one to four.
+3. Use the authenticated Google Form, upload the 256x256 logo, review the prepared answers and submit. Retain the actual confirmation and time.
+
+Browser control and authenticated GitHub tools are unavailable in the current session. Unauthenticated access to the file-upload form returned 401. Do not claim that local files, a ZIP or the Netlify website substitute for the explicitly required GitHub repository field. Do not fabricate a submission receipt.
+
+Feature freeze: preserve the deployed release bytes and interface. No paid service, mainnet publication, wallet signature or additional onchain release is needed to prepare this truthful prototype submission. Own TapeOut release remains unpublished and user validation count remains zero.

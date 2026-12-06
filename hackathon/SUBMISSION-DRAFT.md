@@ -1,6 +1,6 @@
 # TapeGuard — submission draft
 
-Status: public video complete; application/repository links and remaining registration fields still pending. Updated December 6, 2026. Do not claim the planned release is live. The actual Google Form was inspected through Chrome: full name, nationality, 256×256 logo, Telegram handle, project X account, team email, team size (maximum four), factual team background, elevator pitch, GitHub URL and a maximum-three-minute video URL are required. A website link is also available, and the official event rules require an app access link. No submission confirmation has been verified.
+Status: public website and video verified. Netlify serves the exact prepared 30-file release without authentication. Public GitHub repository and remaining registration fields are still pending. Updated December 6, 2026. Do not claim the planned release is live. The actual Google Form was inspected through Chrome: full name, nationality, 256×256 logo, Telegram handle, project X account, team email, team size (maximum four), factual team background, elevator pitch, GitHub URL and a maximum-three-minute video URL are required. A website link is also available, and the official event rules require an app access link. No submission confirmation has been verified.
 
 ## Project description
 
@@ -43,7 +43,7 @@ Built during the event: original TapeGuard application, scoped allowance reader,
 
 ## Required links and identity — pending completion
 
-- Public working application: PENDING (local preview is not a judge-accessible URL).
+- Public working application: https://silly-biscotti-d08ac3.netlify.app ? unauthenticated HTTP 200, TapeGuard page title, exact release manifest, all 30 served release hashes, original-source match and altered-source rejection by reference hash verified December 6, 2026. Browser rendering and interactive flows were not tested in this public check.
 - Public source repository: PENDING (local Git exists; hosting source push is blocked).
 - Demo video: https://youtu.be/qSSiJBljNbE — publicly published December 5, 2026, 2:08.733. It uses genuine product still captures and receipt diagrams, with AI-generated narration, rather than a continuous screen recording.
 - Own TapeOut name, publisher, container and release hash: PENDING; use verified publication receipt only.

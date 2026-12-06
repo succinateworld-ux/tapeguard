@@ -34,7 +34,7 @@ Original app.js SHA-256: `3741c8d5005aba345b51d80d5f255bb6626cfea9506b4133004fc4
 
 ## Honest current status
 
-No Render service, successful Render deployment or live website URL has been verified. Sites project `appgprj_6b10075d9970819192cb98ece91633a8` has version 0 and no live URL. Netlify once showed a success-page title, but its address and contents were never retrieved or verified. Do not present either as a confirmed deployment.
+No Render service or successful Render deployment has been verified. A public Netlify deployment was subsequently verified: https://silly-biscotti-d08ac3.netlify.app. Unauthenticated HTTP 200, the TapeGuard title, exact release manifest and all 30 served hashes match the prepared release. Original-source acceptance and altered-source rejection were verified by comparison with the served source reference hash. Browser rendering and interactive flows remain untested in this public check. Sites project `appgprj_6b10075d9970819192cb98ece91633a8` has version 0 and no live URL. Netlify now hosts the verified public website at https://silly-biscotti-d08ac3.netlify.app. The Sites project remains unpublished. Website publication was completed through this user-completed Netlify fallback; the requested Render service and public GitHub repository remain uncreated.
 
 CLI Git pushes from the previous session could not reach github.com or git.chatgpt-team.site on port 443. Native Chrome accessibility capture also failed, and the browser host was unavailable. Prefer the newly connected provider tools over repeating those failed paths. Never extract credentials from browser storage or print tokens.
 
@@ -54,3 +54,19 @@ Official references:
 - https://render.com/docs/static-sites
 - https://render.com/docs/blueprint-spec
 - https://learn.chatgpt.com/docs/plugins
+
+## Latest continuation access check
+
+Checked 2026-12-06T15:10:32.260Z. This session exposed no authenticated GitHub or Render tools. The plugin catalog returned installed=false for both providers. The local GitHub plugin directory exists, but no authenticated GitHub tool is available here.
+
+Direct HTTP checks to github.com and dashboard.render.com both failed with "Unable to connect to the remote server". The browser access host was unavailable. Native Chrome capture failed; native Edge capture failed after activation and one supported retry. Do not repeat these checks without an access or environment change.
+
+Revalidated all 30 local release files. The prepared source ZIP is still 142,559 bytes (SHA-256 d92ce3f490a71246994cae3553973ce3efc44a842ee11b771bdd80c3b710c408); all 30 archived release hashes match, its Blueprint matches the checkout, and the build verifier is present. Application assets and archive were left unchanged.
+
+No repository or service was published, and no public URL or deploy ID was obtained. Full evidence: artifacts/submission/render-session-access-check.json. publication-links.json retains null publication URLs.
+
+Continuation requires authenticated GitHub and Render tools available to the task, or a usable authenticated browser and network route. Existing authorization covers publishing the prepared source and deploying the free Render static site; no additional publication permission is needed.
+
+## Verified public website ? December 6, 2026
+
+https://silly-biscotti-d08ac3.netlify.app is publicly accessible without authentication. All 30 release file hashes and the exact release manifest match the prepared release. The existing response headers are present. Evidence: artifacts/submission/netlify-publication-verification.json. Publication links and both registration-answer copies now contain the verified URL. No public GitHub repository, Render service or registration confirmation has been created.

@@ -6,7 +6,11 @@ Project name: TapeGuard
 
 Elevator pitch:
 
-TapeGuard helps X Layer users understand a token spending permission in plain language and check whether application code matches a trusted reference. It combines a read-only ERC-20 allowance check with a controlled demonstration using its actual application source: original bytes pass, while a copy changed to request unlimited approval is rejected without execution. The prototype uses the official TapeKit kernel for verified TapeOut file reads. Our own independently pinned TapeOut release is implemented but remains unpublished. The app prepares permission-removal transaction details without connecting a wallet, signing or sending transactions.
+TapeGuard helps X Layer users understand one ERC-20 token-spending permission and compare application source with a trusted reference. It reads allowance evidence without a wallet connection, explains zero/limited/unlimited permissions, and demonstrates source integrity using the actual app: original bytes match, while an altered unlimited-approval request is rejected without execution. It prepares approve-zero transaction details but never signs or sends them.
+
+The prototype uses the official TapeKit kernel for genuine TapeOut file reads on X Layer. The demonstrated container is third-party; TapeGuard's own pinned-release verifier is implemented, but its own TapeOut release remains unpublished. Integrity matching is not a code-safety audit.
+
+The initial audience is X Layer users reviewing permissions and teams distributing verifiable releases. We plan to reach them through educational demos in X Layer communities and consented usability feedback. The proposed model keeps consumer checks free and explores paid release-integration support for teams; pricing and demand are unvalidated. Teams could return for release updates and users for permission reviews after using apps. New event work includes the scoped reader, explanations, source challenge, release verifier, receipts and interface. Next steps are an authorized independently pinned TapeOut release, broader coverage and independent user testing. No independent users or revenue are claimed. Live app: https://silly-biscotti-d08ac3.netlify.app
 
 Team background — based only on work in this project conversation, to confirm before submission:
 
@@ -24,10 +28,10 @@ Demo announcements: https://x.com/Succinate_World/status/2129299113347010820 and
 
 Repository URL: pending public source publication.
 
-Application URL: pending public hosting.
+Application URL: https://silly-biscotti-d08ac3.netlify.app (public access verified without authentication on December 6, 2026; release manifest and all 30 served file hashes match the prepared release).
 
 Integration evidence: X Layer chain 196; official TapeKit read of 1.2.344.tape/index.html; third-party container 0xc17315daccfd657a249c2bc8ba6576bafd06940e; holder/publisher 0xf64be6a1975af587c8883271ec46f72960cee7f3; file SHA-256 758d3e839a784cdb4db6a74d9407b82ffe77c030965f582ff5fd4adf7f6d516f. This is recorded proof from December 3, not ownership of that container or an official TapeGuard release.
 
 Own release: prepared three-file anchor and publisher/container/release pinning implementation; publication and independent readback remain pending. A public unrelated container must not be represented as ours.
 
-New development and limitations: see SUBMISSION-DRAFT.md. Actual independent-user validation count remains zero. The proposed free-checks/paid-integration business model is unvalidated. The video uses genuine product still captures rather than continuous interaction footage.
+New development and limitations: see SUBMISSION-DRAFT.md. The official event page and deadline were rechecked December 6, 2026. Actual independent-user validation count remains zero. The proposed free-checks/paid-integration business model is unvalidated. The video uses genuine product still captures rather than continuous interaction footage.
