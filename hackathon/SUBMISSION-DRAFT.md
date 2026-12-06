@@ -1,6 +1,6 @@
 # TapeGuard — submission draft
 
-Status: links and registration identity still pending. Updated December 4, 2026. Do not submit with pending links or claim the planned release is live. The actual Google Form was inspected through Chrome: full name, nationality, 256×256 logo, Telegram handle, project X account, team email, team size (maximum four), factual team background, elevator pitch, GitHub URL and a maximum-three-minute video URL are required. A website link is also available. The saved form is a draft, not a submitted entry.
+Status: public video complete; application/repository links and remaining registration fields still pending. Updated December 6, 2026. Do not claim the planned release is live. The actual Google Form was inspected through Chrome: full name, nationality, 256×256 logo, Telegram handle, project X account, team email, team size (maximum four), factual team background, elevator pitch, GitHub URL and a maximum-three-minute video URL are required. A website link is also available, and the official event rules require an app access link. No submission confirmation has been verified.
 
 ## Project description
 
@@ -45,9 +45,9 @@ Built during the event: original TapeGuard application, scoped allowance reader,
 
 - Public working application: PENDING (local preview is not a judge-accessible URL).
 - Public source repository: PENDING (local Git exists; hosting source push is blocked).
-- Demo video: narrated/captioned MP4 complete, 2:08.733, at artifacts/pitch/TapeGuard-Pitch-WITH-SOUND.mp4. Public viewing URL still pending. It uses genuine product still captures and receipt diagrams, not a continuous screen recording.
+- Demo video: https://youtu.be/qSSiJBljNbE — publicly published December 5, 2026, 2:08.733. It uses genuine product still captures and receipt diagrams, with AI-generated narration, rather than a continuous screen recording.
 - Own TapeOut name, publisher, container and release hash: PENDING; use verified publication receipt only.
-- Team/contact details and eligibility: confirm actual information; do not invent or infer.
+- Project X account: https://x.com/Succinate_World . Full name, nationality and team email were supplied explicitly by the applicant; Telegram handle and team size remain unconfirmed. Keep registration personal details out of the public source bundle.
 - New work and limitations: as described above; update all claims after final verification.
 
 ## Submission timing

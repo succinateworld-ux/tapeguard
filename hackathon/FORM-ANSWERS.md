@@ -1,6 +1,6 @@
 # TapeGuard registration answers
 
-Prepared December 4, 2026. This file is reviewable form content; it does not establish a submitted application.
+Updated December 6, 2026. This file is reviewable form content; it does not establish a submitted application.
 
 Project name: TapeGuard
 
@@ -12,11 +12,15 @@ Team background — based only on work in this project conversation, to confirm 
 
 SuccinateWorld builds user-facing applications, including healthcare and education projects such as NurseBridge and NurseQuest. TapeGuard applies that focus on understandable experiences to Web3 permissions and application integrity. AI assistance was used in development and preparation. No clinical credentials, revenue, customer totals or team members are asserted here.
 
-Missing personal/team fields: full name, nationality, Telegram handle, project X account, team size. Confirm the team email and the factual background above with the applicant. Do not infer nationality from timezone or residence.
+The applicant has explicitly supplied their full name, nationality and team email in the registration conversation. Keep those personal registration details out of this public source template. Telegram handle and team size remain unconfirmed.
+
+Project X account: https://x.com/Succinate_World
 
 Logo: artifacts/branding/TapeGuard-logo-256.png (256×256).
 
-Video: artifacts/pitch/TapeGuard-Pitch-WITH-SOUND.mp4 (2:08.733, 1080p, narrated and captioned). A public viewing URL is still required.
+Demo video URL: https://youtu.be/qSSiJBljNbE (public, published December 5, 2026; 2:08.733, 1080p, narrated and captioned).
+
+Demo announcements: https://x.com/Succinate_World/status/2129299113347010820 and https://lnkd.in/p/eer-ey7Y . These are project announcements, not independent-user validation.
 
 Repository URL: pending public source publication.
 
