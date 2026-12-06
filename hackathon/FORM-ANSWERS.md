@@ -14,9 +14,9 @@ The initial audience is X Layer users reviewing permissions and teams distributi
 
 Team background — based only on work in this project conversation, to confirm before submission:
 
-SuccinateWorld builds user-facing applications, including healthcare and education projects such as NurseBridge and NurseQuest. TapeGuard applies that focus on understandable experiences to Web3 permissions and application integrity. AI assistance was used in development and preparation. No clinical credentials, revenue, customer totals or team members are asserted here.
+TapeGuard is a solo project by SuccinateWorld, which builds user-facing applications including education projects such as NurseBridge and NurseQuest. TapeGuard applies that focus on understandable experiences to Web3 permissions and application integrity. AI assistance was used in development and preparation. No clinical credentials, revenue, customer totals or team members are asserted here.
 
-The applicant has explicitly supplied their full name, nationality and team email in the registration conversation. Keep those personal registration details out of this public source template. Telegram handle and team size remain unconfirmed.
+The applicant has explicitly supplied their full name, nationality and team email in the registration conversation. Keep those personal registration details out of this public source template. The applicant confirmed a solo entry; Telegram and other registration details are recorded in the private applicant materials.
 
 Project X account: https://x.com/Succinate_World
 

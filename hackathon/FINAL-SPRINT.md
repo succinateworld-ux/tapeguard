@@ -8,7 +8,7 @@ Completed: public application https://silly-biscotti-d08ac3.netlify.app; exact r
 
 Still required before submission:
 1. Publish the prepared source to an actual accessible public GitHub repository and insert that repository URL.
-2. Confirm the applicant's Telegram @username and actual team size, one to four.
+2. Applicant details are complete: solo entry confirmed; contact fields are in the private registration materials.
 3. Use the authenticated Google Form, upload the 256x256 logo, review the prepared answers and submit. Retain the actual confirmation and time.
 
 Browser control and authenticated GitHub tools are unavailable in the current session. Unauthenticated access to the file-upload form returned 401. Do not claim that local files, a ZIP or the Netlify website substitute for the explicitly required GitHub repository field. Do not fabricate a submission receipt.

@@ -1,6 +1,6 @@
 # Final readiness review - December 6, 2026
 
-Outcome: NOT READY FOR FINAL SUBMISSION because required source/identity fields are missing. This is an internal evidence review, not organizer scores or a prize prediction. Official criteria are unweighted: https://web3.okx.com/xlayer/build-x-series . The deadline was rechecked December 6: December 7, 2026 at 23:59 UTC (December 8 at 00:59 Lagos), still marked provisional in the FAQ.
+Outcome: NOT READY FOR FINAL SUBMISSION because the required public GitHub repository and final registration confirmation are missing. This is an internal evidence review, not organizer scores or a prize prediction. Official criteria are unweighted: https://web3.okx.com/xlayer/build-x-series . The deadline was rechecked December 6: December 7, 2026 at 23:59 UTC (December 8 at 00:59 Lagos), still marked provisional in the FAQ.
 
 | Official criterion | Evidence available | Remaining limitation |
 |---|---|---|
@@ -12,7 +12,7 @@ Outcome: NOT READY FOR FINAL SUBMISSION because required source/identity fields 
 
 Completed access links: application https://silly-biscotti-d08ac3.netlify.app ; video https://youtu.be/qSSiJBljNbE .
 
-Required registration blockers: public GitHub repository URL; confirmed Telegram handle; confirmed actual team size (maximum four); authenticated Google Form access and a successful final submission receipt. Full name, nationality and team email were recovered from the prior registration conversation and are kept only in the ignored private submission materials.
+Required registration blockers: public GitHub repository URL; authenticated Google Form access and a successful final submission receipt. Full name, nationality and team email were recovered from the prior registration conversation and are kept only in the ignored private submission materials.
 
 The official rules allow use of existing ecosystem tools and do not require an owned processor or an owned TapeOut release. The prototype's actual third-party integration and unpublished own-release limitation must remain explicit; do not turn the optional own-release milestone into an invented mandatory gate or represent it as completed.
 

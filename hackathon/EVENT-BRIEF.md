@@ -1,6 +1,6 @@
 # TapeOut Accelerate — decision brief
 
-Rechecked December 6, 2026. Current status: NOT READY FOR FINAL SUBMISSION. The public Netlify website and public demo video are complete. A required public GitHub repository, confirmed Telegram handle/team size, and the registration confirmation are still missing.
+Rechecked December 6, 2026. Current status: NOT READY FOR FINAL SUBMISSION. The public Netlify website and public demo video are complete. The required public GitHub repository and registration confirmation are still missing. Applicant contact and solo-team details are complete in the private form materials.
 
 Primary sources:
 - https://web3.okx.com/xlayer/build-x-series
